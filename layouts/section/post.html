@@ -1,0 +1,21 @@
+{{- define "main" -}}
+{{/* Override of the theme's post list: lays out the Photo cards in a responsive grid. */}}
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+  {{ with .Content }}
+  <div class="article-style" itemprop="articleBody">{{ . }}</div>
+  {{ end }}
+
+  {{ $paginator := .Paginate .Data.Pages }}
+  <div class="row">
+    {{ range $paginator.Pages }}
+    <div class="col-lg-4 col-md-6 mb-4">
+      {{ partial "li_card" . }}
+    </div>
+    {{ end }}
+  </div>
+
+  {{ partial "pagination" . }}
+</div>
+{{- end -}}

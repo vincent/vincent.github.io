@@ -1,0 +1,71 @@
+# Site configuration (Hugo + Academia theme)
+# Docs: https://gohugo.io/documentation/
+
+title = "Vincent Lark"
+baseURL = "https://vincent.github.io/"
+copyright = "&copy; {year} Vincent Lark"
+googleAnalytics = ""
+
+theme = "academia-hugo"
+
+enableGitInfo = false
+defaultContentLanguage = "en"
+hasCJKLanguage = false
+defaultContentLanguageInSubdir = false
+removePathAccents = true
+
+pagination.pagerSize = 12
+enableEmoji = true
+footnotereturnlinkcontents = "<sup>^</sup>"
+ignoreFiles = ["\\.ipynb$", ".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$"]
+
+[services.disqus]
+  shortname = ""
+
+[build]
+  noJSConfigInAssets = false
+  useResourceCacheWhen = "fallback"
+  [build.buildStats]
+    enable = true
+  [[build.cachebusters]]
+    source = 'assets/.*\.(js|ts|jsx|tsx)'
+    target = '(js|scripts|javascript)'
+  [[build.cachebusters]]
+    source = 'assets/.*\.(css|sass|scss)$'
+    target = '(css|styles|scss|sass)'
+  [[build.cachebusters]]
+    source = 'assets/.*\.(.*)$'
+    target = '$1'
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+
+# Photo posts are stored in content/post/ but served under /photo/.
+[permalinks]
+  [permalinks.page]
+    post = "/photo/:slug/"
+  [permalinks.section]
+    post = "/photo/"
+
+[imaging]
+  resampleFilter = "lanczos"
+  quality = 90
+  anchor = "smart"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  publication_type = "publication_types"
+  author = "authors"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[caches]
+  [caches.images]
+    dir = ":resourceDir/_gen"
+    maxAge = "720h"
+  [caches.assets]
+    dir = ":resourceDir/_gen"
+    maxAge = "720h"

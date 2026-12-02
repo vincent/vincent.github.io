@@ -1,0 +1,26 @@
+{{/* Site override of the theme's contact widget: centered list of contact links (no form, no map). */}}
+{{ $page := .page }}
+<div class="row contact-widget">
+  <div class="col-12 text-center section-heading">
+    <h1>{{ with $page.Title }}{{ . | markdownify }}{{ end }}</h1>
+    {{ with $page.Params.subtitle }}<p>{{ . | markdownify }}</p>{{ end }}
+  </div>
+  {{ with $page.Content }}
+  <div class="col-12 text-center"><p>{{ . | markdownify }}</p></div>
+  {{ end }}
+  <div class="col-12 text-center">
+    <ul class="list-inline mb-0">
+      {{ range site.Params.contact_links }}
+      {{ $pack := or .icon_pack "fas" }}
+      {{ $pack_prefix := cond (in (slice "fab" "fas" "far" "fal") $pack) "fa" $pack }}
+      {{ $scheme := (urls.Parse .link).Scheme }}
+      <li class="list-inline-item mx-2 mb-3">
+        <a class="btn btn-outline-primary btn-lg" href="{{ .link | safeURL }}"
+          {{ if in (slice "http" "https") $scheme }}target="_blank" rel="noopener"{{ end }}>
+          <i class="{{ $pack }} {{ $pack_prefix }}-{{ .icon }} mr-2" aria-hidden="true"></i>{{ .name }}
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+</div>
