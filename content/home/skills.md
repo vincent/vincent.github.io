@@ -1,36 +1,24 @@
 +++
-widget = "featurette"
+widget = "blank"
 headless = true
 active = true
 weight = 30
 
 title = "Skills"
-subtitle = "TECHNOLOGIES I MASTER"
+subtitle = "WHAT I WORK WITH"
 
-[[feature]]
-  icon = "js"
-  icon_pack = "fab"
-  name = "JavaScript & Node.js"
-  parcent = "95%"
-
-[[feature]]
-  icon = "html5"
-  icon_pack = "fab"
-  name = "HTML5 & CSS3"
-  parcent = "90%"
-
-[[feature]]
-  icon = "php"
-  icon_pack = "fab"
-  name = "PHP"
-  parcent = "90%"
-
-[[feature]]
-  icon = "linux"
-  icon_pack = "fab"
-  name = "Linux, Ubuntu & Git"
-  parcent = "85%"
+[design]
+  columns = "2"
 +++
-**Also used successfully:** Selenium, Nightwatch, PostgreSQL, Redis, MySQL, Elasticsearch, Python, Amazon AWS, Azure.
 
-**Tried on personal projects:** Actionhero, React, React Native, Ruby, MongoDB.
+**Web development.** I've built and maintained web applications professionally with Java, C#, PHP, Node.js and Angular, on top of solid HTML5, CSS3 and JavaScript/TypeScript foundations.
+
+**Cloud & infrastructure.** I've deployed stacks on Amazon AWS, Microsoft Azure and on premise, and I'm comfortable with everything in between.
+
+**Systems.** I mostly work on Linux, with Docker for packaging and deployment, and I'm not afraid of bare-bones servers where I set up and maintain everything by hand.
+
+**Testing & quality.** I'm used to test automation with Cypress and Playwright, and have also used Selenium and Nightwatch. Git and CI/CD pipelines are part of my daily workflow.
+
+**Data.** I've worked with PostgreSQL, MySQL, Redis and Elasticsearch, depending on what the application needs.
+
+**Also explored on personal projects:** Python, React, React Native and MongoDB.

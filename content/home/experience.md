@@ -18,7 +18,7 @@ date_format = "Jan 2006"
   date_start = "2014-09-01"
   date_end = ""
   description = """
-Financial services. *PHP, Symfony2, Node.js, Redis, Azure, SQL Server, Selenium, Nightwatch*
+Order-to-cash SaaS. *.NET, Angular, Redis, Azure, SQL Server, MCP, AI tooling*
 
 * Developing and maintaining features
 * Improving the developer ecosystem: version control strategies, deployments, testing
