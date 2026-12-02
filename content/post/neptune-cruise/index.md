@@ -1,6 +1,6 @@
 ---
-title: "Neptune Cruise"
-summary: "A boat waiting on turquoise water."
+title: "Île aux Cerfs, Mauritius"
+summary: "Taxi boat leaving the shore."
 date: "2026-12-01T12:00:00Z"
 tags: [photo]
 categories: []
@@ -13,6 +13,6 @@ image:
   preview_only: false
 projects: []
 ---
-A boat waiting on turquoise water.
+Taxi boat leaving the shore.
 
 [See more on Instagram](https://www.instagram.com/allyouneedisgnu/)

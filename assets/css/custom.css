@@ -2,3 +2,10 @@
 .btn.btn-lg {
   margin-top: 0.75rem;
 }
+
+/* Center section headings (e.g. Experience) on mobile */
+@media (max-width: 991.98px) {
+  .section-heading {
+    text-align: center;
+  }
+}

@@ -65,6 +65,7 @@ contact_links = [
   {icon = "envelope", icon_pack = "fas", name = "Email", link = "mailto:vincent.lark@gmail.com"},
   {icon = "github", icon_pack = "fab", name = "GitHub", link = "https://github.com/vincent"},
   {icon = "stack-overflow", icon_pack = "fab", name = "Stack Overflow", link = "https://stackoverflow.com/users/1689894/vincent"},
+  {icon = "file-pdf", icon_pack = "fas", name = "Resume", link = "/Vincent_Lark_Resume.pdf"},
   ]
 
 # Map: 0 = no map.

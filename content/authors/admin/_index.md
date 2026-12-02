@@ -11,16 +11,9 @@ organizations:
   - name: Aston iTrade Finance
     url: ""
 
-bio: Full stack developer. JavaScript, Node.js, PHP, Go, 3D on the web and open source.
+bio: Full stack developer. Shell, TypeScript, C#, Go, Svelte and open source.
 
 display_education: true
-
-interests:
-  - JavaScript & Node.js
-  - 3D on the web & games
-  - Developer tooling
-  - Open source
-  - Photography
 
 education:
   courses:

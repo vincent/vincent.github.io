@@ -23,4 +23,4 @@ hero_media = "avatar.jpg"
 +++
 ## My name is **Vincent Lark** and I'm a **full stack developer**
 
-I build web applications, developer tooling and the occasional 3D game engine. JavaScript and Node.js are my daily tools; PHP, Go and Linux are close by.
+I build web applications, developer tooling and the occasional game. Shell, TypeScript and C# are my daily tools; Go and Svelte are close by. Open source is where I feel at home.

@@ -1,5 +1,5 @@
 ---
-title: "The tree in the window"
+title: "Uzamal, Mexico"
 summary: "A huge tree framed by an open café window."
 date: "2026-11-01T12:00:00Z"
 tags: [photo]

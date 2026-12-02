@@ -1,5 +1,5 @@
 ---
-title: "Mountain trail"
+title: "French Alpes"
 summary: "A trail between snowy peaks and the last patches of spring snow."
 date: "2026-10-01T12:00:00Z"
 tags: [photo]
